@@ -1,10 +1,11 @@
 **Abstraktor** es una herramienta diseñada para asistir en la validación de implementaciones de protocolos distribuidos mediante la generación automática de abstracciones preservadoras de habilitación (EPAs). A diferencia de otras herramientas que solo detectan fallos de ejecución, **Abstraktor** apunta a identificar errores en la lógica de negocio de las implementaciones.
 
-La solución se compone de tres elementos principales:
+La solución se basa en cuatro componentes principales:
 
-1. Un instrumentador que expone el estado interno de la ejecución.
-2. Una extensión de la herramienta Mallory para realizar *fuzzing* y monitoreo del estado.
-3. El componente **Abstraktor**, encargado de generar y exportar las abstracciones.
+1. **Instrumentador**: Procesa el código fuente de la aplicación para generar un ejecutable capaz de exponer su estado interno.  
+2. **Extensión de Mallory**: Un fork de la herramienta Mallory que realiza *fuzzing* eficiente sobre el ejecutable instrumentado y extrae su estado interno.  
+3. **Generador de EPAs**: Construye y exporta abstracciones (EPAs) utilizando los datos recolectados durante la ejecución con Mallory.  
+4. **Herramienta CLI**: Coordina y orquesta la interacción entre los distintos componentes para producir las abstracciones finales.
 
 ---
 
