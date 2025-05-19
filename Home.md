@@ -31,5 +31,4 @@ Un ítem del backlog se considera *done* cuando:
    - Debe compilar sin errores ni warnings críticos.
    - Si se agregaron tests automatizados, deben correr correctamente en CI.
    - Si se testeó manualmente, debe incluirse documentación clara del procedimiento y resultados esperados.
-3. El ítem fue movido al estado "Done" en el sistema de seguimiento de tareas.
 
